@@ -1767,8 +1767,13 @@ function convertAllToEnglish() {
     if (dictionary[trimmed]) {
       node.nodeValue = node.nodeValue.replace(trimmed, dictionary[trimmed]);
     } else {
-      // Partial matching for sentences
+      // Partial matching for sentences.
+      // Generic short words (jaise "Explore") ko poori sentence mein replace karna
+      // naya content corrupt kar deta tha — "Explore India" ko "Explore Destinations
+      // India" bana deta tha. Ab wo sirf tabhi badalte hain jab poora label unhe
+      // exactly match karta ho (upar ka exact-match check).
       for (const [hindi, english] of Object.entries(dictionary)) {
+        if (hindi.length < 9) continue;
         if (node.nodeValue.includes(hindi)) {
           node.nodeValue = node.nodeValue.replaceAll(hindi, english);
         }

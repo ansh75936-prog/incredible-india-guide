@@ -68,8 +68,14 @@
       [data-theme="dark"] h3, body.dark h3 {
         color: #ffffff !important;
       }
-      /* Weather Section CSS Backup Hide */
-      [id*="weather"], [class*="weather"], .weather-section {
+      /* Weather Section CSS Backup Hide
+         Sirf modal ke duplicate weather widgets chhupayein —
+         homepage ka live weather panel (#weather) visible rehna chahiye
+         kyunki nav aur footer usi link karte hain. */
+      #stateDetailModal [id*="weather"],
+      #stateDetailModal [class*="weather"],
+      .weather-section,
+      [id*="weather"]:not(#weather) {
         display: none !important;
         visibility: hidden !important;
       }
@@ -133,7 +139,7 @@
   if (oldOverlay) oldOverlay.remove();
 
   const currentUser = JSON.parse(localStorage.getItem('incredible_user') || 'null');
-  const savedTheme = localStorage.getItem('theme') || 'light';
+  const savedTheme = localStorage.getItem('theme') || 'dark';
 
   const drawerHTML = `
     <div id="unifiedDrawerOverlay" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.75); z-index:2147483646; backdrop-filter:blur(3px);"></div>
@@ -263,6 +269,13 @@
     box-shadow: 0 4px 16px rgba(0,0,0,0.6) !important;
   `;
 
+    // Legacy floating button ko visually chhupa diya gaya hai (purane logo ke upar
+    // overlap kar raha tha). Drawer ab premium nav ke "App Tools" link se khulta hai
+    // — button chhupa hone ke bawajood programmatic click se drawer chalega.
+    hamBtn.style.setProperty('display', 'none', 'important');
+    hamBtn.setAttribute('aria-hidden', 'true');
+    hamBtn.setAttribute('tabindex', '-1');
+
   // 7. REAL WORKING THEME TOGGLE LOGIC
   function applyTheme(theme) {
     const html = document.documentElement;
@@ -288,7 +301,7 @@
 
   const themeSwitchBtn = document.getElementById('inDrawerThemeToggle');
   themeSwitchBtn.addEventListener('click', function () {
-    const currentTheme = localStorage.getItem('theme') || 'light';
+    const currentTheme = localStorage.getItem('theme') || 'dark';
     const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme);
 

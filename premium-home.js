@@ -17,6 +17,7 @@
         initNavSpy();
         initSearch();
         initSmoothScroll();
+        initLegacyMenuTriggers();
     }
 
     /* ---------- Mobile menu ---------- */
@@ -183,6 +184,26 @@
                 }
             });
         }
+    }
+
+    /* ---------- Legacy app-menu drawers (kept reachable, no visual overlap) ---------- */
+    function initLegacyMenuTriggers() {
+        $$('[data-legacy-menu]').forEach((trigger) => {
+            trigger.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.getElementById(trigger.getAttribute('data-legacy-menu'));
+                if (!target) return;
+                // Close the premium drawer first so the legacy drawer is visible.
+                const menu = $('#pxMobileMenu');
+                const backdrop = $('#pxBackdrop');
+                const toggle = $('#pxNavToggle');
+                if (menu) menu.classList.remove('px-open');
+                if (backdrop) backdrop.classList.remove('px-open');
+                if (toggle) toggle.classList.remove('px-open');
+                document.body.style.overflow = '';
+                target.click();
+            });
+        });
     }
 
     /* ---------- Smooth anchor scrolling with sticky offset ---------- */

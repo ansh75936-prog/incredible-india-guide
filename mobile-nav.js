@@ -49,12 +49,33 @@ function hideMessyTopHeaderElements() {
     `;
     document.head.appendChild(styleHide);
 
-    // DOM se text ke zariye bhi dhund kar hide karein taaki kuch bache na
-    document.querySelectorAll('*').forEach(el => {
-        if (el.textContent && (el.textContent.includes('24x7 Tourism Helpline') || el.textContent.includes('View Submissions')) && el.tagName !== 'BODY' && el.tagName !== 'HTML') {
-            if (el.children.length >= 2) {
-                el.style.display = 'none';
-            }
+    // DOM se text ke zariye bhi bachayen chhupayein — lekin sirf header/topbar ke
+    // UI chrome ko. Pehle ka logic poore document par text match karta tha, jisse
+    // footer/main jaise structural containers (jinke andar "24x7 Tourism Helpline"
+    // likha tha) bhi hidden ho jate the aur poora page blank dikhta tha.
+    const CHROME_SELECTORS = [
+        '.topbar button',
+        '.topbar a',
+        '.topbar-right',
+        '.topbar .badge',
+        '.header-actions button',
+        '.header-actions a',
+        '.header-actions select',
+        'button[aria-label*="Submissions"]',
+        'a[href*="submission"]'
+    ];
+
+    document.querySelectorAll(CHROME_SELECTORS.join(', ')).forEach(el => {
+        if (!el.textContent) return;
+        if (el.textContent.includes('24x7 Tourism Helpline') || el.textContent.includes('View Submissions')) {
+            el.style.display = 'none';
+        }
+    });
+
+    // Safety net: page ka main content structure kabhi hide nahi hona chahiye.
+    document.querySelectorAll('#main-content, main, footer, section').forEach(el => {
+        if (el.children.length > 0 && el.style.display === 'none') {
+            el.style.removeProperty('display');
         }
     });
 }
@@ -90,6 +111,12 @@ function setupThreeDotMenuAndDrawer() {
         justify-content: center;
         box-shadow: 0 4px 14px rgba(0,0,0,0.6);
     `;
+
+    // Purana 3-dot button visually chhupa diya gaya hai (naye premium logo par overlap
+    // kar raha tha). Drawer ko premium nav ke link se khola ja sakta hai.
+    threeDotBtn.style.setProperty('display', 'none', 'important');
+    threeDotBtn.setAttribute('aria-hidden', 'true');
+    threeDotBtn.setAttribute('tabindex', '-1');
     document.body.appendChild(threeDotBtn);
 
     // Slide-out Side Drawer Menu (Jisme 24/7 Helpline, Registry, Submissions, Cost Estimator sab shamil hai)
