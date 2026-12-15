@@ -1,0 +1,34 @@
+{
+  "systemSetup": [],
+  "templateName": "custom",
+  "projectDependencies": [],
+  "codeChecks": [
+    {
+      "name": "Check JavaScript Syntax",
+      "command": "for f in *.js; do node --check \"$f\" || exit 1; done"
+    }
+  ],
+  "buildSteps": [],
+  "runStep": [
+    {
+      "name": "Run Dev Server",
+      "command": "npx --yes serve@14 -s . -l tcp://0.0.0.0:4000",
+      "port": 4000
+    }
+  ],
+  "deploySteps": [],
+  "cleanupFiles": [
+    "node_modules",
+    ".env",
+    ".ideavo/project",
+    ".ideavo/config",
+    ".ideavo/template"
+  ],
+  "packageManager": "npm",
+  "envPaths": [
+    {
+      "name": "default",
+      "path": ".env"
+    }
+  ]
+}
