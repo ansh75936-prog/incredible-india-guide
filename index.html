@@ -1,0 +1,2059 @@
+<!DOCTYPE html>
+<html lang="en-IN" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+    <title>Incredible India — Discover the Beauty of India | Premium Travel &amp; Tourism Portal</title>
+    
+    <!-- Cache Prevention Meta Tags -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+
+    <!-- Meta SEO & Social Tags -->
+    <meta name="description" content="INCREDIBLE INDIA - Discover the Beauty of India. Explore India's Culture, Heritage, Nature and Endless Adventures across 28 States and 8 Union Territories with curated destinations, experiences, travel guides and climate advisories.">
+    <meta name="keywords" content="Incredible India, India Tourism, Discover the Beauty of India, Explore India, Taj Mahal, Varanasi, Jaipur, Kashmir, Kerala, Goa, Manali, Rishikesh, 28 States 8 UTs, Golden Triangle, Himalayas, Backwaters, Mountains, Beaches, Wildlife, Cultural Heritage, Spiritual Tourism">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://incredibleindiaguide.in/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://incredibleindiaguide.in/">
+    <meta property="og:title" content="Incredible India Guide | National Travel & Tourism Portal">
+    <meta property="og:description" content="Complete travel directory for India's 28 states and 8 union territories with live trip cost calculator and verified itineraries.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&h=630&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Incredible India Guide | National Travel & Tourism Portal">
+    <meta name="twitter:description" content="Explore Bharat with curated circuits, 36 state/UT guides, and smart trip budgeting.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&h=630&q=80">
+
+    <!-- Fonts & Leaflet Map Styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <link rel="stylesheet" href="premium-home.css?v=1.0">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://incredibleindiaguide.in/#website",
+          "url": "https://incredibleindiaguide.in/",
+          "name": "Incredible India Guide",
+          "description": "National Travel & Tourism Experience Portal for Bharat",
+          "inLanguage": "en-IN"
+        },
+        {
+          "@type": "TravelAgency",
+          "@id": "https://incredibleindiaguide.in/#agency",
+          "name": "Incredible India Guide Portal",
+          "url": "https://incredibleindiaguide.in/",
+          "description": "Comprehensive independent travel resource covering 28 Indian States & 8 Union Territories.",
+          "telephone": "1363",
+          "areaServed": "IN"
+        }
+      ]
+    }
+    </script>
+    <style>
+        .topbar,
+        header .theme-toggle-btn,
+        header select,
+        header #currencySelector,
+        header .currency-select,
+        header .currency-wrap,
+        header [class*="currency"],
+        header [id*="currency"],
+        header [class*="theme"],
+        header [id*="theme"],
+        header button[onclick*="theme"],
+        header button[onclick*="Theme"],
+        .header-actions {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
+
+        #unified3DotBtn,
+        button[aria-label*="Menu"],
+        .topbar-left,
+        .topbar-left button {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            pointer-events: auto !important;
+            position: fixed !important;
+            top: 12px !important;
+            left: 12px !important;
+            z-index: 99999 !important;
+        }
+        .topbar-right,
+        .topbar select,
+        .topbar .theme-toggle-btn,
+        .topbar button:not([aria-label*="Menu"]):not(#unified3DotBtn),
+        .header-actions .currency-select-box,
+        .header-actions .theme-toggle-btn,
+        #hamburgerBtn,
+        .hamburger-btn {
+            display: none !important;
+            visibility: hidden !important;
+        }
+
+        .topbar {
+            background: transparent !important;
+            border: none !important;
+        }
+
+        :root {
+            --primary: #FF5412;
+            --primary-dark: #D43800;
+            --primary-light: #FFF2EC;
+            --secondary: #0D7A68;
+            --secondary-dark: #085246;
+            --secondary-light: #EBF7F5;
+            --accent: #F59E0B;
+            --dark-950: #060A13;
+            --dark-900: #0C1424;
+            --dark-800: #142038;
+            --dark-card: #182642;
+            --dark-border: rgba(255, 255, 255, 0.08);
+            --text-main: #0F172A;
+            --text-muted: #4A5A70;
+            --bg-base: #F8FAFD;
+            --surface: #FFFFFF;
+            --border-light: #E2E8F2;
+            --shadow-subtle: 0 4px 20px rgba(12, 20, 36, 0.04);
+            --shadow-card: 0 12px 32px rgba(12, 20, 36, 0.07);
+            --shadow-float: 0 24px 50px rgba(12, 20, 36, 0.16);
+            --radius-sm: 10px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        [data-theme="dark"] {
+            --primary: #FF6A32;
+            --primary-dark: #FF5412;
+            --primary-light: #2A1710;
+            --secondary: #229A84;
+            --secondary-dark: #0D7A68;
+            --secondary-light: #102723;
+            --text-main: #F1F5F9;
+            --text-muted: #94A3B8;
+            --bg-base: #070C16;
+            --surface: #0E1726;
+            --border-light: #1E293B;
+            --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.4);
+            --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.5);
+            --shadow-float: 0 24px 50px rgba(0, 0, 0, 0.7);
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden !important;
+            position: relative;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -60px;
+            left: 20px;
+            background: var(--primary);
+            color: #FFFFFF;
+            padding: 10px 18px;
+            font-weight: 700;
+            border-radius: 6px;
+            z-index: 9999;
+            text-decoration: none;
+            transition: top 0.2s ease;
+        }
+        .skip-link:focus { top: 15px; }
+
+        .icon-svg {
+            display: inline-block;
+            width: 1.1em;
+            height: 1.1em;
+            stroke-width: 0;
+            stroke: currentColor;
+            fill: currentColor;
+            vertical-align: -0.15em;
+        }
+
+        /* --- Header Navigation --- */
+        header {
+            position: sticky;
+            top: 0;
+            background: var(--surface);
+            backdrop-filter: blur(16px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-light);
+            transition: all 0.3s ease;
+        }
+
+        .navbar {
+            max-width: 1360px;
+            margin: 0 auto;
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.95rem;
+            font-weight: 800;
+            color: var(--text-main);
+            letter-spacing: -0.5px;
+        }
+
+        .brand-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--primary), #FF8040);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+            font-size: 1.3rem;
+            box-shadow: 0 6px 18px rgba(255, 84, 18, 0.35);
+        }
+
+        .brand-logo span { color: var(--primary); }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.8rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover { color: var(--primary); }
+
+        /* --- HERO --- */
+        /* --- CINEMATIC HERO ---
+           Layers: photo (midground) -> glow (background) -> scrim -> content (foreground).
+           Motion is decorative; reduced-motion users get the static final frame. */
+        .hero {
+            position: relative;
+            min-height: 88vh;
+            overflow: hidden;
+            isolation: isolate;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #FFFFFF;
+            padding: 6.5rem 1.5rem 7rem;
+            background: #0B1020;
+        }
+
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .hero-media,
+        .hero-glow {
+            position: absolute;
+            inset: -6%;
+            will-change: transform;
+        }
+
+        .hero-poster,
+        .hero-video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero-video {
+            opacity: 0;
+            transition: opacity 1.2s ease;
+        }
+
+        .hero-video.is-playing { opacity: 0.85; }
+
+        .hero-glow {
+            background:
+                radial-gradient(circle at 18% 22%, rgba(255, 153, 51, 0.35), transparent 42%),
+                radial-gradient(circle at 82% 78%, rgba(27, 94, 32, 0.4), transparent 48%);
+            mix-blend-mode: screen;
+        }
+
+        .hero-scrim {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(26, 35, 126, 0.55) 0%, rgba(11, 16, 32, 0.6) 45%, rgba(11, 16, 32, 0.96) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            width: 100%;
+            max-width: 1080px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero-reveal {
+            opacity: 0;
+            animation: hero-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0s) forwards;
+        }
+
+        .hero-badge-pill {
+            position: relative;
+            isolation: isolate;
+            background: rgba(255, 248, 231, 0.14);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 248, 231, 0.3);
+            padding: 0.5rem 1.4rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 1.8rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #FFF8E7;
+        }
+
+        .hero-badge-pill::before {
+            content: "";
+            position: absolute;
+            inset: -6px;
+            z-index: -1;
+            border-radius: inherit;
+            background: radial-gradient(circle, rgba(255, 153, 51, 0.45), transparent 70%);
+            animation: hero-breathe 4s ease-in-out infinite;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.4rem, 6vw, 4.8rem);
+            line-height: 1.2;
+            max-width: 1000px;
+            margin-bottom: 1.25rem;
+            text-shadow: 0 4px 25px rgba(0, 0, 0, 0.55);
+        }
+
+        .hero-word {
+            display: inline-block;
+            opacity: 0;
+            transform-origin: 50% 100%;
+            animation: hero-word-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0s) forwards;
+        }
+
+        .hero-word.accent { color: #FF9933; }
+
+        .hero-lede {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            line-height: 1.5;
+            max-width: 680px;
+            color: #E2E8F0;
+            margin-bottom: 2.25rem;
+        }
+
+        .hero-ctas {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 2rem;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            min-height: 52px;
+            padding: 14px 28px;
+            border-radius: 999px;
+            border: 1px solid transparent;
+            font-size: 1rem;
+            font-weight: 700;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.3s ease, color 0.25s ease;
+        }
+
+        .hero-cta-primary {
+            background: #FF9933;
+            color: #1A1A2E;
+            box-shadow: 0 10px 30px rgba(255, 153, 51, 0.35);
+        }
+
+        .hero-cta-primary:hover {
+            background: #FFB366;
+            box-shadow: 0 14px 40px rgba(255, 153, 51, 0.5);
+        }
+
+        .hero-cta-ghost {
+            background: rgba(255, 255, 255, 0.08);
+            color: #FFFFFF;
+            border-color: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+        .hero-cta-ghost:hover {
+            background: rgba(255, 255, 255, 0.18);
+            border-color: #FFFFFF;
+        }
+
+        .hero-trust {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            list-style: none;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-trust li {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(255, 248, 231, 0.1);
+            border: 1px solid rgba(255, 248, 231, 0.25);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #FFF8E7;
+        }
+
+        .hero-trust a {
+            color: #FFFFFF;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        .hero-trust a:hover { text-decoration: underline; }
+
+        .trust-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #FF9933;
+        }
+
+        .hero-scroll-cue {
+            position: absolute;
+            bottom: 1.25rem;
+            left: 0;
+            right: 0;
+            margin: 0 auto;
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFFFF;
+        }
+
+        .hero-scroll-bounce {
+            width: 14px;
+            height: 14px;
+            border-right: 2px solid #FFFFFF;
+            border-bottom: 2px solid #FFFFFF;
+            transform: rotate(45deg);
+            animation: hero-bounce 1.8s ease-in-out infinite;
+        }
+
+        .hero-cta:focus-visible,
+        .hero-trust a:focus-visible,
+        .hero-scroll-cue:focus-visible {
+            outline: 3px solid #FFB366;
+            outline-offset: 3px;
+        }
+
+        .search-dock:focus-within {
+            animation: search-pulse 2.4s ease-in-out infinite;
+        }
+
+        body header.nav-glass {
+            background: rgba(11, 16, 32, 0.72) !important;
+            backdrop-filter: blur(18px) saturate(160%) !important;
+            -webkit-backdrop-filter: blur(18px) saturate(160%) !important;
+            border-bottom-color: rgba(255, 255, 255, 0.12) !important;
+        }
+
+        body header.nav-glass .brand-logo,
+        body header.nav-glass .nav-links a {
+            color: #FFFFFF;
+        }
+
+        @keyframes hero-rise {
+            from { opacity: 0; transform: translateY(18px); }
+            to { opacity: 1; transform: none; }
+        }
+
+        @keyframes hero-word-in {
+            from { opacity: 0; transform: translateY(0.6em) rotateX(-60deg); }
+            to { opacity: 1; transform: none; }
+        }
+
+        @keyframes hero-breathe {
+            0%, 100% { transform: scale(0.96); opacity: 0.6; }
+            50% { transform: scale(1.06); opacity: 1; }
+        }
+
+        @keyframes hero-bounce {
+            0%, 100% { transform: translateY(0) rotate(45deg); }
+            50% { transform: translateY(8px) rotate(45deg); }
+        }
+
+        @keyframes search-pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255, 153, 51, 0.45), var(--shadow-float); }
+            50% { box-shadow: 0 0 0 10px rgba(255, 153, 51, 0), var(--shadow-float); }
+        }
+
+        @media (max-width: 768px) {
+            .hero { padding: 5.5rem 1.25rem 6rem; }
+            .hero-ctas { flex-direction: column; width: 100%; }
+            .hero-cta { width: 100%; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .hero-reveal,
+            .hero-word,
+            .hero-scroll-bounce,
+            .hero-badge-pill::before,
+            .search-dock:focus-within {
+                animation: none !important;
+            }
+            .hero-reveal,
+            .hero-word {
+                opacity: 1;
+                transform: none;
+            }
+            .hero-video { transition: none; }
+        }
+
+        .search-dock {
+            background: var(--surface);
+            padding: 10px 14px;
+            border-radius: 60px;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            max-width: 920px;
+            box-shadow: var(--shadow-float);
+        }
+
+        .dock-input {
+            flex: 1.2;
+            display: flex;
+            align-items: center;
+            padding: 0 1.2rem;
+            border-right: 1px solid var(--border-light);
+        }
+
+        .dock-input svg {
+            color: var(--primary);
+            font-size: 1.15rem;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+
+        .dock-input input, .dock-input select {
+            width: 100%;
+            border: none;
+            outline: none;
+            background: transparent;
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .dock-btn {
+            background: var(--primary);
+            color: #FFFFFF;
+            border: none;
+            padding: 1.15rem 2.6rem;
+            border-radius: 50px;
+            font-size: 1.02rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.25s ease;
+        }
+
+        .dock-btn:hover { background: var(--primary-dark); transform: scale(1.02); }
+
+        .search-results-feedback {
+            max-width: 920px;
+            width: 100%;
+            margin: 1.2rem auto 0;
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(8px);
+            color: #E2E8F0;
+            font-size: 0.88rem;
+            font-weight: 600;
+            display: none;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .quick-pills-bar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 1rem auto 2.5rem;
+            position: relative;
+            z-index: 20;
+            padding: 0 1.5rem;
+            max-width: 1100px;
+        }
+
+        .pill-chip {
+            background: var(--surface);
+            border: 1px solid var(--border-light);
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.92rem;
+            color: var(--text-main);
+            box-shadow: var(--shadow-card);
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            transition: all 0.25s ease;
+        }
+
+        .pill-chip svg { color: var(--primary); }
+
+        .pill-chip:hover, .pill-chip.active {
+            background: var(--text-main);
+            color: var(--surface);
+            border-color: var(--text-main);
+            transform: translateY(-3px);
+        }
+
+        /* --- Stats --- */
+        .stats-strip {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border-light);
+            padding: 2.8rem 1.5rem;
+        }
+
+        .stats-grid {
+            max-width: 1360px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat-box h3 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .stat-box p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- Sections Layout --- */
+        .section-wrap {
+            max-width: 1360px;
+            margin: 0 auto;
+            padding: 6rem 1.5rem;
+        }
+
+        .section-header-box {
+            text-align: center;
+            max-width: 780px;
+            margin: 0 auto 3.8rem;
+        }
+
+        .section-subhead {
+            color: var(--primary);
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.8px;
+            margin-bottom: 0.6rem;
+            display: block;
+        }
+
+        .section-header-box h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 3.5vw, 2.9rem);
+            color: var(--text-main);
+            line-height: 1.25;
+            margin-bottom: 0.8rem;
+        }
+
+        .section-header-box p {
+            color: var(--text-muted);
+            font-size: 1.08rem;
+        }
+
+        /* --- 36 States & UTs Hub --- */
+        .states-vault-area {
+            background: var(--bg-base);
+            padding: 6rem 1.5rem;
+            border-top: 1px solid var(--border-light);
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .vault-pill-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 3.2rem;
+        }
+
+        .vault-pill {
+            background: var(--surface);
+            border: 1px solid var(--border-light);
+            padding: 0.75rem 1.6rem;
+            border-radius: 50px;
+            font-size: 0.94rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .vault-pill:hover, .vault-pill.active {
+            background: var(--text-main);
+            color: var(--surface);
+            border-color: var(--text-main);
+            transform: translateY(-2px);
+        }
+
+        .vault-grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 22px;
+            max-width: 1360px;
+            margin: 0 auto;
+        }
+
+        .state-card-tile {
+            background: var(--surface);
+            border-radius: var(--radius-md);
+            padding: 1.35rem;
+            border: 1px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            box-shadow: var(--shadow-subtle);
+            cursor: pointer;
+            transition: all 0.25s ease;
+            text-align: left;
+            width: 100%;
+        }
+
+        .state-card-tile:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-card);
+        }
+
+        .state-tile-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--primary-light);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+            transition: 0.2s ease;
+        }
+
+        .state-card-tile:hover .state-tile-icon {
+            background: var(--primary);
+            color: #FFFFFF;
+        }
+
+        .state-tile-meta h3 {
+            font-size: 1.08rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 2px;
+        }
+
+        .state-tile-meta span {
+            font-size: 0.83rem;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        /* --- Destination Cards --- */
+        .destinations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 30px;
+        }
+
+        .destination-card-unit {
+            background: var(--surface);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+            box-shadow: var(--shadow-subtle);
+            transition: all 0.35s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .destination-card-unit:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-card);
+        }
+
+        .dest-card-img-wrap {
+            position: relative;
+            height: 235px;
+            overflow: hidden;
+        }
+
+        .dest-card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .dest-tag-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            color: var(--dark-900);
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 5px 12px;
+            border-radius: 50px;
+            text-transform: uppercase;
+        }
+
+        .btn-share-dest {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-900);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn-share-dest:hover {
+            background: var(--primary);
+            color: #FFFFFF;
+        }
+
+        .dest-body-meta {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .dest-loc-badge {
+            color: var(--primary);
+            font-size: 0.88rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 6px;
+        }
+
+        .dest-card-heading {
+            font-size: 1.34rem;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 8px;
+        }
+
+        .dest-card-desc {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-bottom: 1.4rem;
+            flex: 1;
+        }
+
+        .dest-card-foot {
+            border-top: 1px solid var(--border-light);
+            padding-top: 1.1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .btn-inspect-guide {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 0.88rem;
+            padding: 8px 16px;
+            border-radius: 50px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-inspect-guide:hover {
+            background: var(--primary);
+            color: #FFFFFF;
+        }
+
+        /* --- Live Weather --- */
+        .weather-panel-card {
+            background: var(--surface);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 3rem 2.5rem;
+            margin-bottom: 5rem;
+            box-shadow: var(--shadow-card);
+        }
+
+        .weather-city-select-bar {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 2.5rem;
+        }
+
+        .weather-city-chip {
+            background: var(--bg-base);
+            border: 1px solid var(--border-light);
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            cursor: pointer;
+            color: var(--text-muted);
+            transition: all 0.2s;
+        }
+
+        .weather-city-chip.active, .weather-city-chip:hover {
+            background: var(--primary);
+            color: #FFFFFF;
+            border-color: var(--primary);
+        }
+
+        .weather-display-row {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr 1fr;
+            gap: 20px;
+            align-items: center;
+            background: var(--bg-base);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border-light);
+        }
+
+        .weather-main-temp h4 {
+            font-size: 2.8rem;
+            color: var(--text-main);
+            line-height: 1;
+        }
+
+        .weather-main-temp span {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .weather-stat-cell h5 {
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .weather-stat-cell strong {
+            font-size: 1.3rem;
+            color: var(--text-main);
+        }
+
+        @media (max-width: 1024px) {
+            .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+            .weather-display-row { grid-template-columns: 1fr 1fr; gap: 15px; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .search-dock { flex-direction: column; border-radius: 24px; padding: 16px; }
+            .dock-input { border-right: none; border-bottom: 1px solid var(--border-light); width: 100%; padding: 12px 0; }
+            .dock-btn { width: 100%; margin-top: 12px; justify-content: center; }
+            .weather-display-row { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body id="top">
+
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Top Emergency Bar -->
+    <div class="topbar">
+        <div class="topbar-wrap">
+            <div class="topbar-left">
+                <span>24x7 Tourism Helpline: 1363 (Toll Free)</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation (Premium) -->
+    <header id="pxSiteHeader">
+        <nav class="px-nav" id="pxNav" aria-label="Main Navigation">
+            <a href="#top" class="px-brand brand" aria-label="Incredible India — Homepage">
+                <div class="px-brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm0-464a208 208 0 1 1 0 416 208 208 0 1 1 0-416zm-59 133.7l163.6 75.5c4.7 2.2 8.5 5.9 10.6 10.6L446.7 395.4c4.8 10.5-2.7 22.4-14 22.4-3.5 0-6.9-1.1-9.8-3.1L259.3 339.2c-4.7-2.2-8.5-5.9-10.6-10.6L173.2 165c-4.8-10.5 2.7-22.4 14-22.4 3.5 0 6.9 1.1 9.8 3.1z"/></svg>
+                </div>
+                <div class="px-brand-text">
+                    <b>Incredible India</b>
+                    <i>Travel &amp; Tourism</i>
+                </div>
+            </a>
+
+            <ul class="px-nav-links">
+                <li><a class="px-nav-link" href="#top">Home</a></li>
+                <li><a class="px-nav-link" href="#explore-india">Explore India</a></li>
+                <li><a class="px-nav-link" href="#states">States &amp; Cities</a></li>
+                <li><a class="px-nav-link" href="#destinations">Destinations</a></li>
+                <li><a class="px-nav-link" href="#experiences">Experiences</a></li>
+                <li><a class="px-nav-link" href="#travel-guide">Travel Guide</a></li>
+                <li><a class="px-nav-link" href="#about-us">About Us</a></li>
+                <li><a class="px-nav-link" href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#popular-destinations" class="px-nav-cta">Plan Your Trip</a>
+
+            <button type="button" id="pxNavToggle" class="px-nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="pxMobileMenu">
+                <i class="px-bar" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile navigation drawer -->
+    <div class="px-backdrop" id="pxBackdrop" aria-hidden="true"></div>
+    <nav class="px-mobile-menu" id="pxMobileMenu" aria-label="Mobile Navigation" aria-hidden="true">
+        <h4>Incredible India</h4>
+        <a href="#top">Home</a>
+        <a href="#explore-india">Explore India</a>
+        <a href="#states">States &amp; Cities</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#travel-guide">Travel Guide</a>
+        <a href="#about-us">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#travel-guide">Plan Your Trip</a>
+        <a href="tel:1363">24x7 Helpline: 1363</a>
+        <a href="#" data-legacy-menu="appHamburgerBtn">App Tools, Login &amp; Language</a>
+        <a href="#" data-legacy-menu="navThreeDotBtn">Travel Utilities &amp; Inquiries</a>
+    </nav>
+
+    <!-- MAIN CONTENT START -->
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="hero-media">
+                    <img class="hero-poster" src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1920&q=80" alt="" fetchpriority="high">
+                    <video id="heroVideo" class="hero-video" muted loop playsinline preload="none" data-src="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-snowy-mountains-in-winter-41584-large.mp4"></video>
+                </div>
+                <div class="hero-glow"></div>
+                <div class="hero-scrim"></div>
+            </div>
+
+            <div class="hero-content">
+            <div class="hero-badge-pill hero-reveal" style="--d: 0s">
+                <svg class="icon-svg" viewBox="0 0 512 512" aria-hidden="true"><path d="M349.565 98.783C295.978 98.783 251.721 64 184.348 64c-24.955 0-47.309 4.382-68.043 12.013V48c0-8.837-7.163-16-16-16s-16 7.163-16 16v416c0 8.837 7.163 16 16 16s16-7.163 16-16V300.916c20.734-7.631 43.088-12.013 68.043-12.013 67.373 0 111.63 34.783 165.217 34.783 48.067 0 86.667-27.869 116.326-47.643 14.542-9.695 16.126-29.07 3.518-40.75-34.908-32.327-72.247-52.128-119.444-52.128z"/></svg>
+                One Nation, Infinite Colors
+            </div>
+            <h1 id="hero-heading">
+                <span class="hero-word px-hero-title" style="--d: 0.15s">INCREDIBLE INDIA</span>
+                <span class="hero-word px-hero-sub" style="--d: 0.27s">Discover the Beauty of India</span>
+            </h1>
+            <p class="hero-lede hero-reveal" style="--d: 0.6s">Explore India's Culture, Heritage, Nature and Endless Adventures — from Himalayan peaks to Kerala's backwaters and Rajasthan's royal palaces across 28 states and 8 union territories.</p>
+
+            <div class="hero-ctas hero-reveal" style="--d: 0.75s">
+                <a href="#popular-destinations" class="hero-cta hero-cta-primary" data-magnetic>Explore Destinations</a>
+                <a href="#travel-guide" class="hero-cta hero-cta-ghost">Plan Your Trip</a>
+            </div>
+
+            <div class="hero-reveal" style="--d: 0.85s">
+                <button type="button" class="px-hero-mini" id="heroWatchBtn">
+                    <svg class="icon-svg" viewBox="0 0 512 512" aria-hidden="true" style="width:16px;height:16px;fill:var(--px-saffron)"><path d="M499.1 236.4l-128-112c-9.5-8.3-23.5-9.9-34.8-4.1s-16.9 16.6-16.9 28.9v224c0 12.3 7.4 23.8 18.9 28.8s25.3 3.9 34.8-4.1l128-112c9.6-8.4 12.9-22.2 8.1-34.2s-16.6-18.2-30.1-15.4z"/></svg>
+                    Watch India in Motion
+                </button>
+            </div>
+
+            <ul class="hero-trust hero-reveal" style="--d: 0.9s">
+                <li><span class="trust-dot" aria-hidden="true"></span>Verified by Ministry of Tourism</li>
+                <li><span class="trust-dot" aria-hidden="true"></span><a href="tel:1363">24x7 Helpline: 1363</a></li>
+            </ul>
+
+            <div class="search-dock" role="search">
+                <div class="dock-input">
+                    <svg class="icon-svg" viewBox="0 0 384 512" aria-hidden="true"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 86.04 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0z"/></svg>
+                    <label for="liveSearchInput" class="visually-hidden" style="position:absolute; width:1px; height:1px; overflow:hidden;">Search destination or state</label>
+                    <input type="text" id="liveSearchInput" placeholder="Kahan jana chahte hain? (e.g. Manali, Goa, Jaipur)..." autocomplete="off">
+                </div>
+                <div class="dock-input">
+                    <svg class="icon-svg" viewBox="0 0 576 512" aria-hidden="true"><path d="M264.5 5.2c14.9-6.9 32.1-6.9 47 0l218.6 101c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L45.9 149.8C37.4 145.9 32 137.4 32 128s5.4-17.9 13.9-21.8L264.5 5.2z"/></svg>
+                    <label for="directStateSelect" class="visually-hidden" style="position:absolute; width:1px; height:1px; overflow:hidden;">Filter by state</label>
+                    <select id="directStateSelect">
+                        <option value="">Sabhi Rajya (All States & UTs)</option>
+                        <option value="Rajasthan">Rajasthan</option>
+                        <option value="Himachal Pradesh">Himachal Pradesh</option>
+                        <option value="Uttarakhand">Uttarakhand</option>
+                        <option value="Goa">Goa</option>
+                        <option value="Kerala">Kerala</option>
+                        <option value="Jammu & Kashmir">Jammu & Kashmir</option>
+                        <option value="Ladakh">Ladakh</option>
+                        <option value="Uttar Pradesh">Uttar Pradesh</option>
+                        <option value="Tamil Nadu">Tamil Nadu</option>
+                        <option value="Karnataka">Karnataka</option>
+                        <option value="Meghalaya">Meghalaya</option>
+                        <option value="Sikkim">Sikkim</option>
+                    </select>
+                </div>
+                <button class="dock-btn" id="dockSearchBtn" aria-label="Submit search">
+                    <svg class="icon-svg" viewBox="0 0 512 512" aria-hidden="true"><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0s208 93.1 208 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg>
+                    Explore
+                </button>
+            </div>
+
+            <div id="searchAriaLive" class="search-results-feedback" aria-live="polite"></div>
+            </div>
+
+            <a href="#states" class="hero-scroll-cue hero-reveal" style="--d: 1.4s" aria-label="Scroll to explore India">
+                <span class="hero-scroll-bounce" aria-hidden="true"></span>
+            </a>
+        </section>
+
+
+        <!-- ============ POPULAR DESTINATIONS (Premium) ============ -->
+        <section class="px-section dark-alt" id="popular-destinations" aria-labelledby="px-popular-title">
+            <div class="px-inner">
+                <div class="px-head px-reveal">
+                    <div>
+                        <span class="px-eyebrow">Most Visited</span>
+                        <h2 class="px-title" id="px-popular-title">Popular <span class="accent">Destinations</span></h2>
+                        <p class="px-sub">Handpicked landmarks and escapes that travellers return to year after year — each with verified seasons, local flavour and practical travel notes.</p>
+                    </div>
+                    <div class="px-head-actions">
+                        <a href="#destinations" class="px-ghost-btn">All Destinations</a>
+                        <a href="#travel-guide" class="px-ghost-btn">Travel Guide</a>
+                    </div>
+                </div>
+
+                <div class="px-dest-grid" id="pxPopularGrid">
+                <article class="px-dest-card px-reveal" data-name="Taj Mahal, Agra" data-state="Uttar Pradesh">
+                    <span class="px-dest-badge">Heritage</span>
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800&q=80" alt="Taj Mahal, Agra, Uttar Pradesh, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Uttar Pradesh</div>
+                        <h3>Taj Mahal, Agra</h3>
+                        <p>The ivory-white monument of love, framed by reflecting pools, marble inlay and sunrise light over the Yamuna.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Oct - Mar</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="px-dest-card px-reveal" data-name="Varanasi, Uttar Pradesh" data-state="Uttar Pradesh">
+                    <span class="px-dest-badge">Spiritual</span>
+                    <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80" alt="Varanasi, Uttar Pradesh, Uttar Pradesh, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Uttar Pradesh</div>
+                        <h3>Varanasi, Uttar Pradesh</h3>
+                        <p>The oldest living city in the world — Ganga ghats, evening aarti and timeless spiritual energy on the riverfront.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Oct - Mar</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="px-dest-card px-reveal" data-name="Jaipur, Rajasthan" data-state="Rajasthan">
+                    <span class="px-dest-badge">Royal</span>
+                    <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=800&q=80" alt="Jaipur, Rajasthan, Rajasthan, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Rajasthan</div>
+                        <h3>Jaipur, Rajasthan</h3>
+                        <p>The Pink City of Hawa Mahal, Amber Fort courtyards and royal Rajasthani hospitality wrapped in living heritage.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Oct - Mar</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="px-dest-card px-reveal" data-name="Kashmir" data-state="Jammu & Kashmir">
+                    <span class="px-dest-badge dark">Paradise</span>
+                    <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=800&q=80" alt="Kashmir, Jammu & Kashmir, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Jammu & Kashmir</div>
+                        <h3>Kashmir</h3>
+                        <p>Dal Lake shikaras, snow-dusted Gulmarg meadows, tulip gardens and the calm of the Valley of Flowers.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Mar - Oct</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="px-dest-card px-reveal" data-name="Kerala Backwaters" data-state="Kerala">
+                    <span class="px-dest-badge dark">Nature</span>
+                    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=800&q=80" alt="Kerala Backwaters, Kerala, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Kerala</div>
+                        <h3>Kerala Backwaters</h3>
+                        <p>Palm-fringed waterways, traditional houseboats, Ayurvedic wellness and the green silence of the Western Ghats.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Sep - Mar</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="px-dest-card px-reveal" data-name="Goa" data-state="Goa">
+                    <span class="px-dest-badge dark">Coast</span>
+                    <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=800&q=80" alt="Goa, Goa, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Goa</div>
+                        <h3>Goa</h3>
+                        <p>Golden beaches, Portuguese-era churches, fresh Goan seafood and legendary night markets by the Arabian Sea.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Nov - Feb</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="px-dest-card px-reveal" data-name="Manali" data-state="Himachal Pradesh">
+                    <span class="px-dest-badge">Hills</span>
+                    <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=800&q=80" alt="Manali, Himachal Pradesh, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Himachal Pradesh</div>
+                        <h3>Manali</h3>
+                        <p>Solang Valley snow, Beas river rafting, Atal Tunnel drives and cosy mountain villages in the Himalaya.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Year Round</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="px-dest-card px-reveal" data-name="Rishikesh" data-state="Uttarakhand">
+                    <span class="px-dest-badge">Adventure</span>
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="Rishikesh, Uttarakhand, India" loading="lazy" width="800" height="1000" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                    <div class="px-dest-body">
+                        <div class="px-dest-loc">Uttarakhand</div>
+                        <h3>Rishikesh</h3>
+                        <p>Yoga capital of the world, riverside cafés, Ganga sunrise and rafting camps at the edge of the Himalayas.</p>
+                        <div class="px-dest-foot">
+                            <span class="px-dest-season">Best time: <strong>Mar - Jun</strong></span>
+                            <a href="#destinations" class="px-explore-btn">Explore More
+                                <svg viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ EXPLORE INDIA BY CATEGORY ============ -->
+        <section class="px-section dark-alt" id="explore-india" aria-labelledby="px-cat-title">
+            <div class="px-inner">
+                <div class="px-head px-reveal">
+                    <div>
+                        <span class="px-eyebrow">Find Your Perfect Trip</span>
+                        <h2 class="px-title" id="px-cat-title">Explore India <span class="accent">by Category</span></h2>
+                        <p class="px-sub">Whether you chase Himalayan sunrise, sandy coastlines or centuries-old temples — choose the travel mood that matches your itinerary.</p>
+                    </div>
+                </div>
+
+                <div class="px-cat-grid">
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80" alt="Mountains India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Mountains</h3>
+                            <span>Snow peaks, deep valleys & high passes</span>
+                            <em>Explore Mountains &rarr;</em>
+                        </div>
+                    </a>
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Beaches India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Beaches</h3>
+                            <span>7,500 km of coastline & island escapes</span>
+                            <em>Explore Beaches &rarr;</em>
+                        </div>
+                    </a>
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=700&q=80" alt="Historical Places India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Historical Places</h3>
+                            <span>Forts, palaces, ruins & UNESCO sites</span>
+                            <em>Explore Historical Places &rarr;</em>
+                        </div>
+                    </a>
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=700&q=80" alt="Religious Places India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Religious Places</h3>
+                            <span>Temples, gurdwaras, mosques & stupas</span>
+                            <em>Explore Religious Places &rarr;</em>
+                        </div>
+                    </a>
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=700&q=80" alt="Wildlife India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Wildlife</h3>
+                            <span>Tigers, elephants, rhinos & sanctuaries</span>
+                            <em>Explore Wildlife &rarr;</em>
+                        </div>
+                    </a>
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=80" alt="Adventure India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Adventure</h3>
+                            <span>Trekking, rafting, diving & desert safari</span>
+                            <em>Explore Adventure &rarr;</em>
+                        </div>
+                    </a>
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=700&q=80" alt="Cultural Heritage India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Cultural Heritage</h3>
+                            <span>Crafts, dances, cuisine & living traditions</span>
+                            <em>Explore Cultural Heritage &rarr;</em>
+                        </div>
+                    </a>
+                    <a href="#destinations" class="px-cat-card px-reveal">
+                        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=700&q=80" alt="Hill Stations India" loading="lazy" width="700" height="900" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80';">
+                        <div class="px-cat-body">
+                            <h3>Hill Stations</h3>
+                            <span>Shimla, Ooty, Darjeeling, Munnar & more</span>
+                            <em>Explore Hill Stations &rarr;</em>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FEATURED EXPERIENCES ============ -->
+        <section class="px-section dark-alt" id="experiences" aria-labelledby="px-exp-title">
+            <div class="px-inner">
+                <div class="px-head px-reveal">
+                    <div>
+                        <span class="px-eyebrow">Curated For You</span>
+                        <h2 class="px-title" id="px-exp-title">Featured <span class="accent">Experiences</span></h2>
+                        <p class="px-sub">Go beyond sightseeing. Live the culture, taste the food, join the festival and feel the spirit of India.</p>
+                    </div>
+                </div>
+
+                <div class="px-exp-grid">
+                    <article class="px-exp-card px-reveal">
+                        <div class="px-exp-icon" aria-hidden="true">
+                            <svg viewBox="0 0 512 512"><path d="M260.7 18.7c-4.6-6.4-13.4-6.4-18 0L19.1 63.2c-6.4 7.1-2.3 18.5 7.3 20.6l25.6 5.6 5.6 25.6c2.1 9.6 13.5 13.7 20.6 7.3l44.5-43.5 44.5 43.5c7.1 6.4 18.5 2.3 20.6-7.3l5.6-25.6 25.6-5.6c9.6-2.1 13.7-13.5 7.3-20.6L260.7 18.7zM256 78.1l12.9 30.6 32.9 6.9-32.9 18.7-4.3 34.3L256 144.2l-8.6 24.4-4.3-34.3-32.9-18.7 32.9-6.9L256 78.1z"/></svg>
+                        </div>
+                        <h3>Indian Culture</h3>
+                        <p>Bharat ka jeevan kala — classical dance, folk music, art forms aur 5,000 saal purani crafts traditions.</p>
+                        <ul class="px-exp-list"><li>Classical Dance</li><li>Folk Music</li><li>Handicrafts</li><li>Textiles</li></ul>
+                        <a href="#destinations" class="px-exp-link">Discover more
+                            <svg viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                        </a>
+                    </article>
+                    <article class="px-exp-card px-reveal">
+                        <div class="px-exp-icon" aria-hidden="true">
+                            <svg viewBox="0 0 512 512"><path d="M0 96c0-35.3 28.7-64 64-64h64c35.3 0 64 28.7 64 64s-28.7 64-64 64H64c-35.3 0-64-28.7-64-64zm32 0c0 17.7 14.3 32 32 32h64c17.7 0 32-14.3 32-32s-14.3-32-32-32H64c-17.7 0-32 14.3-32 32zM448 32h64c17.7 0 32 14.3 32 32s-14.3 32-32 32h-64c-17.7 0-32-14.3-32-32s14.3-32 32-32zm0 128h64c17.7 0 32 14.3 32 32s-14.3 32-32 32h-64c-17.7 0-32-14.3-32-32s14.3-32 32-32z"/></svg>
+                        </div>
+                        <h3>Traditional Food</h3>
+                        <p>From North Indian tandoori to South Indian dosa, Kerala sadya aur Bengal maa-er ranna.</p>
+                        <ul class="px-exp-list"><li>Regional Thalis</li><li>Street Food</li><li>Michelin Guides</li><li>Local Markets</li></ul>
+                        <a href="#destinations" class="px-exp-link">Discover more
+                            <svg viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                        </a>
+                    </article>
+                    <article class="px-exp-card px-reveal">
+                        <div class="px-exp-icon" aria-hidden="true">
+                            <svg viewBox="0 0 512 512"><path d="M253.4 33.4c4.5 6.6 4.5 15.4 0 22L160 197.4 68.7 106.1 214 4.3c8.7-6 20.9-4 27 4.3l12.4 17.1zM96 118.9l50.5 50.5-30.3 30.3-50.5-50.5 30.3-30.3zm-64 64l50.5 50.5-30.3 30.3L18.7 213.2 32 182.9zM368 336c0 26.5 21.5 48 48 48h32c26.5 0 48-21.5 48-48V240h-48v96c0 8.8-7.2 16-16 16s-16-7.2-16-16v-96h-48v96zM336 96h-32c-26.5 0-48 21.5-48 48v96h48v-96c0-8.8 7.2-16 16-16s16 7.2 16 16v96h48v-96c0-26.5-21.5-48-48-48z"/></svg>
+                        </div>
+                        <h3>Festivals of India</h3>
+                        <p>Holi, Diwali, Onam, Baisakhi, Ganesh Chaturthi aur Pongal — India ka asli celebration.</p>
+                        <ul class="px-exp-list"><li>Diwali</li><li>Holi</li><li>Onam</li><li>Pongal</li></ul>
+                        <a href="#destinations" class="px-exp-link">Discover more
+                            <svg viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                        </a>
+                    </article>
+                    <article class="px-exp-card px-reveal">
+                        <div class="px-exp-icon" aria-hidden="true">
+                            <svg viewBox="0 0 512 512"><path d="M256 0c114.9 0 208 93.1 208 208 0 33.4-8 65-22.1 92.6L512 448H0l70.1-147.4C56 273 48 241.4 48 208 48 93.1 141.1 0 256 0zm0 96a112 112 0 1 0 0 224 112 112 0 0 0 0-224zm0 40a72 72 0 1 1 0 144 72 72 0 0 1 0-144z"/></svg>
+                        </div>
+                        <h3>Spiritual Tourism</h3>
+                        <p>Varanasi ki ghat, Bodh Gaya, Ayodhya, Haridwar, Shirdi aur Amritsar — inner journeys.</p>
+                        <ul class="px-exp-list"><li>Meditation</li><li>Temple Trails</li><li>Ganga Aarti</li><li>Retreats</li></ul>
+                        <a href="#destinations" class="px-exp-link">Discover more
+                            <svg viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                        </a>
+                    </article>
+                    <article class="px-exp-card px-reveal">
+                        <div class="px-exp-icon" aria-hidden="true">
+                            <svg viewBox="0 0 512 512"><path d="M256 0c35.3 0 64 28.7 64 64S291.3 128 256 128 192 99.3 192 64 220.7 0 256 0zm0 192c-4.4 0-8.8.4-13.1 1.2l-6.9 62.1-40.4 30.2c-13.4 10-22.6 23.4-27.2 39.1l-25.7 86.6c-3.6 12.1 6.1 24 18.9 24h188.8c12.8 0 22.5-11.9 18.9-24l-25.7-86.6c-4.6-15.7-13.8-29.1-27.2-39.1l-40.4-30.2-6.9-62.1A64.1 64.1 0 0 0 256 192z"/></svg>
+                        </div>
+                        <h3>Adventure Tourism</h3>
+                        <p>Himalayan treks, river rafting, high passes, scuba diving aur desert safari.</p>
+                        <ul class="px-exp-list"><li>Trekking</li><li>Rafting</li><li>Scuba</li><li>Camel Safari</li></ul>
+                        <a href="#destinations" class="px-exp-link">Discover more
+                            <svg viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                        </a>
+                    </article>
+                    <article class="px-exp-card px-reveal">
+                        <div class="px-exp-icon" aria-hidden="true">
+                            <svg viewBox="0 0 512 512"><path d="M96 32h320c26.5 0 48 21.5 48 48v32H48V80c0-26.5 21.5-48 48-48zM32 144h448v64H32v-64zm16 96h416v192c0 17.7-14.3 32-32 32H80c-17.7 0-32-14.3-32-32V240zm96 32v128h64V272H144zm96 0v128h64V272h-64z"/></svg>
+                        </div>
+                        <h3>Historical Heritage</h3>
+                        <p>UNESCO sites, Mughal forts, Vijayanagara ruins, Hampi aur ancient stupas.</p>
+                        <ul class="px-exp-list"><li>UNESCO Sites</li><li>Mughal Forts</li><li>Ancient Ruins</li><li>Museums</li></ul>
+                        <a href="#destinations" class="px-exp-link">Discover more
+                            <svg viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- Quick Category Vibe Pills -->
+        <div class="quick-pills-bar" role="toolbar" aria-label="Category Filters">
+            <button class="pill-chip active" data-vibe="all" aria-pressed="true">
+                <svg class="icon-svg" viewBox="0 0 512 512" aria-hidden="true"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm-35.3-70.3C137 421.3 75.6 348 70.7 258.8 90.7 266.3 114 272 138.7 272c41.3 0 74.7-33.3 74.7-74.7 0-14.9-4.3-28.7-11.7-40.4 12-5.7 25.5-8.9 39.7-8.9 44.8 0 82.2 30.6 92.7 72.2-12 12.5-19.4 29.5-19.4 48.4 0 39.7 32.3 72 72 72 4.1 0 8.1-.3 12-.9-19.1 58.1-66.3 101.4-124.7 114.1z"/></svg>
+                Poora Bharat
+            </button>
+            <button class="pill-chip" data-vibe="hills" aria-pressed="false">
+                <svg class="icon-svg" viewBox="0 0 640 512" aria-hidden="true"><path d="M256 64L32 448h448L256 64zm0 85.5L389.2 400H122.8L256 149.5zm256 66.5L416 384h192L512 216z"/></svg>
+                Hill Stations & Snow
+            </button>
+            <button class="pill-chip" data-vibe="heritage" aria-pressed="false">
+                <svg class="icon-svg" viewBox="0 0 448 512" aria-hidden="true"><path d="M64 32C28.7 32 0 60.7 0 96v320c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm64 96v64h-32v-64h32zm96 0v64h-32v-64h32zm96 0v64h-32v-64h32zM96 288h256v128H96V288z"/></svg>
+                Royal Forts & Palaces
+            </button>
+            <button class="pill-chip" data-vibe="beach" aria-pressed="false">
+                <svg class="icon-svg" viewBox="0 0 576 512" aria-hidden="true"><path d="M569.5 440c0 39.8-32.2 72-72 72-30.6 0-56.9-19.1-67.4-46.2-8.3 4-17.7 6.2-27.6 6.2s-19.3-2.2-27.6-6.2C364.4 492.9 338.1 512 307.5 512s-56.9-19.1-67.4-46.2c-8.3 4-17.7 6.2-27.6 6.2s-19.3-2.2-27.6-6.2C174.4 492.9 148.1 512 117.5 512c-39.8 0-72-32.2-72-72 0-14.8 4.5-28.5 12.2-40H557.3c7.7 11.5 12.2 25.2 12.2 40zM288 32C129.5 32 0 161.5 0 320h576C576 161.5 446.5 32 288 32z"/></svg>
+                Coastal & Islands
+            </button>
+            <button class="pill-chip" data-vibe="spiritual" aria-pressed="false">
+                <svg class="icon-svg" viewBox="0 0 512 512" aria-hidden="true"><path d="M256 0c141.4 0 256 114.6 256 256s-114.6 256-256 256S0 397.4 0 256 114.6 0 256 0zm0 96c-88.4 0-160 71.6-160 160s71.6 160 160 160 160-71.6 160-160-71.6-160-160-160z"/></svg>
+                Spiritual Circuits
+            </button>
+        </div>
+
+        <!-- Key Metrics Strip -->
+        <div class="stats-strip" aria-label="National tourism summary metrics">
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>36</h3>
+                    <p>28 States + 8 Union Territories</p>
+                </div>
+                <div class="stat-box">
+                    <h3>42+</h3>
+                    <p>UNESCO World Heritage Sites</p>
+                </div>
+                <div class="stat-box">
+                    <h3>106+</h3>
+                    <p>National Parks & Wild Forests</p>
+                </div>
+                <div class="stat-box">
+                    <h3>7,500+ km</h3>
+                    <p>Coastline, Bays & Islands</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 36 States & UTs Directory -->
+        <section class="states-vault-area" id="states" aria-labelledby="states-heading">
+            <div class="section-header-box">
+                <span class="section-subhead">Comprehensive Registry</span>
+                <h2 id="states-heading">Bharat Ke Sabhi 28 Rajya Aur 8 UTs</h2>
+                <p>Click on any State or Union Territory tile to view authentic capital, attractions, and seasonal details.</p>
+            </div>
+
+            <div class="vault-pill-tabs" role="tablist" aria-label="Filter States by Region">
+                <button class="vault-pill active" data-region="all" role="tab" aria-selected="true">All 36 Units</button>
+                <button class="vault-pill" data-region="north" role="tab" aria-selected="false">North</button>
+                <button class="vault-pill" data-region="south" role="tab" aria-selected="false">South</button>
+                <button class="vault-pill" data-region="west" role="tab" aria-selected="false">West</button>
+                <button class="vault-pill" data-region="east" role="tab" aria-selected="false">East</button>
+                <button class="vault-pill" data-region="central" role="tab" aria-selected="false">Central</button>
+                <button class="vault-pill" data-region="northeast" role="tab" aria-selected="false">North East</button>
+                <button class="vault-pill" data-region="ut" role="tab" aria-selected="false">Union Territories</button>
+            </div>
+
+            <div class="vault-grid-layout" id="statesVaultContainer">
+                <!-- NORTH (6) -->
+                <button class="state-card-tile" data-region="north" data-state="Himachal Pradesh" onclick="openStateDetail('himachal', this)">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Himachal Pradesh</h3><span>Shimla • Manali • Spiti</span></div>
+                </button>
+                <button class="state-card-tile" data-region="north" data-state="Uttarakhand">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Uttarakhand</h3><span>Rishikesh • Nainital • Kedarnath</span></div>
+                </button>
+                <button class="state-card-tile" data-region="north" data-state="Punjab">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Punjab</h3><span>Amritsar • Wagah • Patiala</span></div>
+                </button>
+                <button class="state-card-tile" data-region="north" data-state="Haryana">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Haryana</h3><span>Kurukshetra • Sultanpur • Morni</span></div>
+                </button>
+                <button class="state-card-tile" data-region="north" data-state="Uttar Pradesh">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Uttar Pradesh</h3><span>Agra • Varanasi • Ayodhya</span></div>
+                </button>
+                <button class="state-card-tile" data-region="north" data-state="Rajasthan">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Rajasthan</h3><span>Jaipur • Udaipur • Jaisalmer</span></div>
+                </button>
+
+                <!-- SOUTH (5) -->
+                <button class="state-card-tile" data-region="south" data-state="Kerala">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Kerala</h3><span>Munnar • Alleppey • Wayanad</span></div>
+                </button>
+                <button class="state-card-tile" data-region="south" data-state="Karnataka">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Karnataka</h3><span>Coorg • Hampi • Mysore</span></div>
+                </button>
+                <button class="state-card-tile" data-region="south" data-state="Tamil Nadu">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Tamil Nadu</h3><span>Ooty • Rameswaram • Madurai</span></div>
+                </button>
+                <button class="state-card-tile" data-region="south" data-state="Andhra Pradesh">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Andhra Pradesh</h3><span>Tirupati • Araku • Vizag</span></div>
+                </button>
+                <button class="state-card-tile" data-region="south" data-state="Telangana">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Telangana</h3><span>Charminar • Golconda • Ramoji</span></div>
+                </button>
+
+                <!-- WEST (3) -->
+                <button class="state-card-tile" data-region="west" data-state="Goa">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Goa</h3><span>Calangute • Dudhsagar • Palolem</span></div>
+                </button>
+                <button class="state-card-tile" data-region="west" data-state="Gujarat">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Gujarat</h3><span>Rann of Kutch • Gir • Statue of Unity</span></div>
+                </button>
+                <button class="state-card-tile" data-region="west" data-state="Maharashtra">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Maharashtra</h3><span>Mumbai • Lonavala • Ajanta-Ellora</span></div>
+                </button>
+
+                <!-- CENTRAL (2) -->
+                <button class="state-card-tile" data-region="central" data-state="Madhya Pradesh">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Madhya Pradesh</h3><span>Khajuraho • Kanha • Ujjain</span></div>
+                </button>
+                <button class="state-card-tile" data-region="central" data-state="Chhattisgarh">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Chhattisgarh</h3><span>Chitrakote • Bastar • Barnawapara</span></div>
+                </button>
+
+                <!-- EAST (4) -->
+                <button class="state-card-tile" data-region="east" data-state="Bihar">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Bihar</h3><span>Bodh Gaya • Nalanda • Rajgir</span></div>
+                </button>
+                <button class="state-card-tile" data-region="east" data-state="Jharkhand">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Jharkhand</h3><span>Betla • Dassam • Parasnath</span></div>
+                </button>
+                <button class="state-card-tile" data-region="east" data-state="Odisha">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Odisha</h3><span>Puri • Konark • Chilika Lake</span></div>
+                </button>
+                <button class="state-card-tile" data-region="east" data-state="West Bengal">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>West Bengal</h3><span>Darjeeling • Sundarbans • Kolkata</span></div>
+                </button>
+
+                <!-- NORTH EAST (8) -->
+                <button class="state-card-tile" data-region="northeast" data-state="Sikkim">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Sikkim</h3><span>Gangtok • Nathula • Gurudongmar</span></div>
+                </button>
+                <button class="state-card-tile" data-region="northeast" data-state="Assam">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Assam</h3><span>Kaziranga • Majuli • Kamakhya</span></div>
+                </button>
+                <button class="state-card-tile" data-region="northeast" data-state="Meghalaya">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Meghalaya</h3><span>Cherrapunji • Dawki • Shillong</span></div>
+                </button>
+                <button class="state-card-tile" data-region="northeast" data-state="Arunachal Pradesh">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Arunachal Pradesh</h3><span>Tawang • Ziro • Sela Pass</span></div>
+                </button>
+                <button class="state-card-tile" data-region="northeast" data-state="Nagaland">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Nagaland</h3><span>Dzukou • Kohima • Khonoma</span></div>
+                </button>
+                <button class="state-card-tile" data-region="northeast" data-state="Manipur">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Manipur</h3><span>Loktak Lake • Imphal • Keibul</span></div>
+                </button>
+                <button class="state-card-tile" data-region="northeast" data-state="Mizoram">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Mizoram</h3><span>Aizawl • Vantawng • Reiek</span></div>
+                </button>
+                <button class="state-card-tile" data-region="northeast" data-state="Tripura">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Tripura</h3><span>Ujjayanta • Unakoti • Neermahal</span></div>
+                </button>
+
+                <!-- 8 UNION TERRITORIES (UT) -->
+                <button class="state-card-tile" data-region="ut" data-state="Jammu & Kashmir">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Jammu & Kashmir (UT)</h3><span>Srinagar • Gulmarg • Pahalgam</span></div>
+                </button>
+                <button class="state-card-tile" data-region="ut" data-state="Ladakh">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Ladakh (UT)</h3><span>Pangong Tso • Nubra • Leh</span></div>
+                </button>
+                <button class="state-card-tile" data-region="ut" data-state="Delhi">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Delhi (NCT)</h3><span>Red Fort • Qutub • India Gate</span></div>
+                </button>
+                <button class="state-card-tile" data-region="ut" data-state="Chandigarh">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Chandigarh (UT)</h3><span>Rock Garden • Sukhna • Rose Garden</span></div>
+                </button>
+                <button class="state-card-tile" data-region="ut" data-state="Andaman & Nicobar Islands">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Andaman & Nicobar (UT)</h3><span>Radhanagar • Cellular Jail • Havelock</span></div>
+                </button>
+                <button class="state-card-tile" data-region="ut" data-state="Lakshadweep">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Lakshadweep (UT)</h3><span>Agatti Atoll • Bangaram • Kavaratti</span></div>
+                </button>
+                <button class="state-card-tile" data-region="ut" data-state="Puducherry">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Puducherry (UT)</h3><span>French Promenade • Auroville • Paradise</span></div>
+                </button>
+                <button class="state-card-tile" data-region="ut" data-state="Dadra & Nagar Haveli and Daman & Diu">
+                    <div class="state-tile-icon" aria-hidden="true"><svg class="icon-svg" viewBox="0 0 512 512"><path d="M256 32L32 448h448L256 32z"/></svg></div>
+                    <div class="state-tile-meta"><h3>Daman & Diu, DNH (UT)</h3><span>Diu Fort • Naida Caves • Jampore</span></div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Popular Destination Cards (Carousel Ready) -->
+        <section class="section-wrap" id="destinations" aria-labelledby="dest-heading">
+            <div class="section-header-box">
+                <span class="section-subhead">Verified Top Picks</span>
+                <h2 id="dest-heading">Bharat Ki Sabse Lokpriya Yatra Sthalein</h2>
+                <p>Every destination features verified best seasons, transit airports, and local cuisine guide.</p>
+            </div>
+
+            <div class="destinations-grid" id="destGridTarget">
+                <!-- Jaipur -->
+                <article class="destination-card-unit" data-state="Rajasthan" data-vibe="heritage">
+                    <div class="dest-card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=600&q=80" alt="Amber Fort in Jaipur, Rajasthan" loading="lazy" width="600" height="235">
+                        <span class="dest-tag-badge">Heritage</span>
+                    </div>
+                    <div class="dest-body-meta">
+                        <div class="dest-loc-badge">Rajasthan</div>
+                        <h3 class="dest-card-heading">Jaipur & Udaipur</h3>
+                        <p class="dest-card-desc">Amer Fort, Hawa Mahal, Pichola Lake aur shahi Rajasthani parampara ka anokha sangam.</p>
+                        <div class="dest-card-foot">
+                            <div class="dest-season-box">Best: <strong>Oct - Mar</strong></div>
+                            <button class="btn-inspect-guide">Guide Dekhein &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Manali -->
+                <article class="destination-card-unit" data-state="Himachal Pradesh" data-vibe="hills">
+                    <div class="dest-card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=600&q=80" alt="Snow valley in Manali, Himachal Pradesh" loading="lazy" width="600" height="235">
+                        <span class="dest-tag-badge">Snow & Hills</span>
+                    </div>
+                    <div class="dest-body-meta">
+                        <div class="dest-loc-badge">Himachal Pradesh</div>
+                        <h3 class="dest-card-heading">Manali, Kasol & Spiti</h3>
+                        <p class="dest-card-desc">Solang Valley skiing, Atal Tunnel, Beas river rafting aur sukoon bhare pahaad.</p>
+                        <div class="dest-card-foot">
+                            <div class="dest-season-box">Best: <strong>Year Round</strong></div>
+                            <button class="btn-inspect-guide" onclick="openStateDetail('himachal', this)">Guide Dekhein &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Kerala -->
+                <article class="destination-card-unit" data-state="Kerala" data-vibe="beach">
+                    <div class="dest-card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=600&q=80" alt="Alleppey Backwaters in Kerala" loading="lazy" width="600" height="235">
+                        <span class="dest-tag-badge">Backwaters</span>
+                    </div>
+                    <div class="dest-body-meta">
+                        <div class="dest-loc-badge">Kerala</div>
+                        <h3 class="dest-card-heading">Munnar & Alleppey</h3>
+                        <p class="dest-card-desc">Chai ke baageeche, traditional houseboats me stay aur Ayurvedic rejuvenations.</p>
+                        <div class="dest-card-foot">
+                            <div class="dest-season-box">Best: <strong>Sep - Mar</strong></div>
+                            <button class="btn-inspect-guide">Guide Dekhein &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Goa -->
+                <article class="destination-card-unit" data-state="Goa" data-vibe="beach">
+                    <div class="dest-card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=600&q=80" alt="Goa beach coast" loading="lazy" width="600" height="235">
+                        <span class="dest-tag-badge">Beaches</span>
+                    </div>
+                    <div class="dest-body-meta">
+                        <div class="dest-loc-badge">Goa</div>
+                        <h3 class="dest-card-heading">North & South Goa</h3>
+                        <p class="dest-card-desc">Water sports, Dudhsagar falls, shant beaches aur Portuguese heritage churches.</p>
+                        <div class="dest-card-foot">
+                            <div class="dest-season-box">Best: <strong>Nov - Feb</strong></div>
+                            <button class="btn-inspect-guide">Guide Dekhein &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Kashmir -->
+                <article class="destination-card-unit" data-state="Jammu & Kashmir" data-vibe="hills">
+                    <div class="dest-card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=600&q=80" alt="Shikara on Dal Lake, Kashmir" loading="lazy" width="600" height="235">
+                        <span class="dest-tag-badge">Paradise</span>
+                    </div>
+                    <div class="dest-body-meta">
+                        <div class="dest-loc-badge">Jammu & Kashmir</div>
+                        <h3 class="dest-card-heading">Srinagar & Gulmarg</h3>
+                        <p class="dest-card-desc">Dal Lake Shikara ride, Gulmarg Gondola ride, tulip garden aur baraf ki chadar.</p>
+                        <div class="dest-card-foot">
+                            <div class="dest-season-box">Best: <strong>Mar - Oct / Dec</strong></div>
+                            <button class="btn-inspect-guide">Guide Dekhein &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Meghalaya (Fixed Clean Public Image) -->
+                <article class="destination-card-unit" data-state="Meghalaya" data-vibe="hills">
+                    <div class="dest-card-img-wrap">
+                        <img src="https://images.pexels.com/photos/1483053/pexels-photo-1483053.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dawki River clear water in Meghalaya" loading="lazy" width="600" height="235">
+                        <span class="dest-tag-badge">Nature</span>
+                    </div>
+                    <div class="dest-body-meta">
+                        <div class="dest-loc-badge">Meghalaya</div>
+                        <h3 class="dest-card-heading">Shillong & Cherrapunji</h3>
+                        <p class="dest-card-desc">Living Root Bridges, saaf-shaffaf Dawki river aur Asia ka sabse geela chhetra.</p>
+                        <div class="dest-card-foot">
+                            <div class="dest-season-box">Best: <strong>Oct - Apr</strong></div>
+                            <button class="btn-inspect-guide">Guide Dekhein &rarr;</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Regional Weather Advisory Widget -->
+        <section class="section-wrap" id="weather" style="padding-top: 0;">
+            <div class="section-header-box">
+                <span class="section-subhead">Climate Advisory</span>
+                <h2>Live Regional Weather Insights</h2>
+                <p>Real-time metrics for clothing recommendations and travel ratings across India.</p>
+            </div>
+
+            <div class="weather-panel-card">
+                <div class="weather-city-select-bar">
+                    <button class="weather-city-chip active" onclick="switchWeather('srinagar', this)">Srinagar (Kashmir)</button>
+                    <button class="weather-city-chip" onclick="switchWeather('manali', this)">Manali (Himachal)</button>
+                    <button class="weather-city-chip" onclick="switchWeather('jaipur', this)">Jaipur (Rajasthan)</button>
+                    <button class="weather-city-chip" onclick="switchWeather('goa', this)">Goa Coast</button>
+                    <button class="weather-city-chip" onclick="switchWeather('munnar', this)">Munnar (Kerala)</button>
+                    <button class="weather-city-chip" onclick="switchWeather('shillong', this)">Shillong (Meghalaya)</button>
+                </div>
+
+                <div class="weather-display-row">
+                    <div class="weather-main-temp">
+                        <h4 id="wTemp">14°C</h4>
+                        <span id="wCondition">Pleasant / Mild Breeze</span>
+                    </div>
+                    <div class="weather-stat-cell">
+                        <h5>Humidity</h5>
+                        <strong id="wHumidity">62%</strong>
+                    </div>
+                    <div class="weather-stat-cell">
+                        <h5>Clothing Advice</h5>
+                        <strong id="wCloth">Light Woollens</strong>
+                    </div>
+                    <div class="weather-stat-cell">
+                        <h5>Travel Rating</h5>
+                        <strong id="wRating" style="color:#059669;">Excellent (4.9/5)</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TRAVEL GUIDE ============ -->
+        <section class="px-section" id="travel-guide" aria-labelledby="px-guide-title">
+            <div class="px-head px-reveal">
+                <div>
+                    <span class="px-eyebrow">Plan With Confidence</span>
+                    <h2 class="px-title" id="px-guide-title">Your <span class="accent">Travel Guide</span></h2>
+                    <p class="px-sub">Four simple steps from daydream to departure — supported by best-season guidance, weather advisories and verified local information.</p>
+                </div>
+                <div class="px-head-actions">
+                    <a href="#popular-destinations" class="px-ghost-btn">Popular Destinations</a>
+                    <a href="#about-us" class="px-ghost-btn">About Us</a>
+                </div>
+            </div>
+
+            <div class="px-guide-grid">
+                <article class="px-guide-step px-reveal">
+                    <div class="px-step-num">01</div>
+                    <h3>Choose Your Destination</h3>
+                    <p>Filter by state or travel mood — mountains, beaches, heritage, wildlife, spirituality and more.</p>
+                </article>
+                <article class="px-guide-step px-reveal">
+                    <div class="px-step-num">02</div>
+                    <h3>Check Best Season</h3>
+                    <p>Verified peak travel windows, climate advisory and clothing guidance for every region.</p>
+                </article>
+                <article class="px-guide-step px-reveal">
+                    <div class="px-step-num">03</div>
+                    <h3>Plan the Route</h3>
+                    <p>Transit airports, railway routes, road links and ready-made day itineraries for every state.</p>
+                </article>
+                <article class="px-guide-step px-reveal">
+                    <div class="px-step-num">04</div>
+                    <h3>Travel &amp; Explore</h3>
+                    <p>Local cuisine, festivals, guides and 24x7 tourism helpline support at 1363 while you travel.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT US ============ -->
+        <section class="px-section" id="about-us" aria-labelledby="px-about-title">
+            <div class="px-about px-reveal">
+                <div>
+                    <span class="px-eyebrow">About Us</span>
+                    <h2 id="px-about-title">A Complete, Trusted Travel Companion for Every Corner of India</h2>
+                    <p>Incredible India is an independent national travel and tourism portal covering all 28 states and 8 union territories — from the cold desert of Ladakh to the warm beaches of Goa, and from the Taj Mahal's marble silence to the Ganga's evening aarti. Every listing is built with verified travel information so that planning a trip across India feels effortless, inspiring and trustworthy.</p>
+                    <p style="margin-bottom:0;">Whether you are a first-time visitor, a family on holiday or a solo traveller chasing the mountains, our guides help you discover the culture, heritage, nature and endless adventures that make India unforgettable.</p>
+                    <div style="margin-top:1.6rem; display:flex; gap:0.7rem; flex-wrap:wrap;">
+                        <a href="#explore-india" class="px-explore-btn">Explore India</a>
+                        <a href="#contact" class="px-ghost-btn">Contact Us</a>
+                    </div>
+                </div>
+                <div class="px-about-stats">
+                    <div><b>36</b><span>States &amp; Union Territories covered</span></div>
+                    <div><b>700+</b><span>Districts with detailed travel notes</span></div>
+                    <div><b>42+</b><span>UNESCO World Heritage Sites</span></div>
+                    <div><b>106+</b><span>National Parks &amp; sanctuaries</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PREMIUM FOOTER ============ -->
+        <footer class="px-footer" id="contact">
+            <div class="px-footer-inner">
+                <div class="px-footer-about">
+                    <div class="px-footer-brand">
+                        <div class="px-brand-mark" aria-hidden="true">
+                            <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm0-464a208 208 0 1 1 0 416 208 208 0 1 1 0-416zm-59 133.7l163.6 75.5c4.7 2.2 8.5 5.9 10.6 10.6L446.7 395.4c4.8 10.5-2.7 22.4-14 22.4-3.5 0-6.9-1.1-9.8-3.1L259.3 339.2c-4.7-2.2-8.5-5.9-10.6-10.6L173.2 165c-4.8-10.5 2.7-22.4 14-22.4 3.5 0 6.9 1.1 9.8 3.1z"/></svg>
+                        </div>
+                        <div class="px-brand-text">
+                            <b>Incredible India</b>
+                            <i>Travel &amp; Tourism</i>
+                        </div>
+                    </div>
+                    <p>Discover India's 28 States, 8 Union Territories, authentic heritage, cultural destinations, national parks, pilgrim routes and hidden escapes — all in one premium travel experience portal.</p>
+                    <div class="px-socials">
+                        <a href="https://www.facebook.com/" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06H297V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg></a>
+                        <a href="https://twitter.com/" aria-label="X (Twitter)" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 512 512"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.769 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.142-51.98-84.142-102.985v-1.299c13.969 7.797 30.214 12.67 47.43 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.491 5.197-37.36 14.294-52.954 51.655 63.673 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.716-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.832-46.132 57.827 21.116-2.274 41.583-8.796 58.141-19.106-23.714 28.541-38.45 61.558-38.45 96.226 0 155.343 126.221 280.394 282.19 280.394 56.152 0 108.374-17.219 154.116-47.106 36.935-30.864 58.902-74.697 58.902-125.967 0-7.798-1.299-15.918-3.899-23.715z"/></svg></a>
+                        <a href="https://www.instagram.com/" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a>
+                        <a href="https://www.youtube.com/" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 576 512"><path d="M549.655 124.083c-6.281-23.65-24.815-42.293-48.477-48.589C458.781 64 288 64 288 64S117.22 64 74.824 76.494c-23.662 6.296-42.196 24.939-48.477 48.589-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.815 41.5 48.477 48.795C117.22 448 288 448 288 448s170.78 0 213.176-12.506c23.662-7.296 42.196-25.145 48.477-48.795C561.412 355.126 561.412 256 561.412 256s0-89.438-11.756-131.917zM317.51 341.61L235.503 256l82.008-85.61v171.22z"/></svg></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#top">Home</a></li>
+                        <li><a href="#explore-india">Explore India</a></li>
+                        <li><a href="#states">States &amp; Cities</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#experiences">Experiences</a></li>
+                        <li><a href="#travel-guide">Travel Guide</a></li>
+                        <li><a href="#about-us">About Us</a></li>
+                        <li><a href="#" data-legacy-menu="appHamburgerBtn">App Tools &amp; Login</a></li>
+                        <li><a href="#" data-legacy-menu="navThreeDotBtn">Travel Utilities &amp; Inquiries</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Popular Destinations</h4>
+                    <ul>
+                        <li><a href="#popular-destinations">Taj Mahal, Agra</a></li>
+                        <li><a href="#popular-destinations">Varanasi, Uttar Pradesh</a></li>
+                        <li><a href="#popular-destinations">Jaipur, Rajasthan</a></li>
+                        <li><a href="#popular-destinations">Kashmir</a></li>
+                        <li><a href="#popular-destinations">Kerala Backwaters</a></li>
+                        <li><a href="#popular-destinations">Goa</a></li>
+                        <li><a href="#popular-destinations">Manali, Himachal</a></li>
+                        <li><a href="#popular-destinations">Rishikesh</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4>Contact Information</h4>
+                    <ul class="px-footer-contact">
+                        <li>
+                            <svg viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.4 29.4 0 44.6 0 62.5C0 83.1 8.8 102.5 22.8 113l32.3 24.3c8.3 6.3 18.8 8.1 28.2 4.9l61.8-20.7c19.1-6.4 29.5-26.6 23.4-45.9l-3.5-11.1 40.6 15.8c11.9 4.6 25.3 2.3 33.4-5.9l21.9-22c13.4-13.4 13.4-35.1 0-48.5L171.3 4.7c-12.6-12.6-33-12.6-45.6 0l-9.4 9.4 48.6 10.5zM336.4 292.5l-97.5-38.1c-4.4-1.7-9.4-1.9-13.9-.4L128 273.3l-40.6-24.3c-2.9-1.7-6.6-1.7-9.5 0l-40.8 40.8c-10.5 10.5-10.5 27.6 0 38.1l105.8 105.8c10.5 10.5 27.6 10.5 38.1 0l40.8-40.8c1.7-2.9 1.7-6.6 0-9.5l-24.3-40.6c8.2-19 6-41.3-6-57.9z"/></svg>
+                            <a href="tel:1363">24x7 Tourism Helpline: 1363 (Toll Free)</a>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 512 512"><path d="M48 96c0-26.5 21.5-48 48-48h320c26.5 0 48 21.5 48 48v320c0 26.5-21.5 48-48 48H96c-26.5 0-48-21.5-48-48V96zm48 48v48h320v-48H96zm0 96v48h320v-48H96zm0 96v48h192v-48H96z"/></svg>
+                            <span>Tourism Ministry of India, New Delhi</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 512 512"><path d="M273.2 99.8C260.5 73.1 219.6 17.3 164.2 17.3c-4.3 0-8.6.6-12.9 1.9l-22.9 6.8c-9.9 2.9-16.1 12.9-13.2 22.8s12.9 16.1 22.8 13.2l17.4-5.2c2.7-.8 5.6.9 6.9 3.5l13.4 26.6c1.6 3.2 4.9 5.2 8.5 5.2h9.4c8.8 0 15.3-8.6 12-17l-9.3-29.9c-2.8-8.9-11.1-15.4-20.4-16.7l-24.5-3.4c19.7-13.7 44.6-20.3 61.4-12.3 22.8 10.9 39.3 41.6 47.1 72.5 5 19.8 8.4 41.3 11.5 61.9 3.6 23.7 4.6 41.3 4.6 57.8 0 12.4-1.2 22.9-3.4 30.1-2.2 7.2-6.5 12.6-11 13.9-2.6 1.4-5.6 2.1-9.2 2.1-3.8 0-7.2-.7-9.9-2-3.4-1.7-6.3-4.6-8.2-8.6-1.9-4-2.6-9-1.9-14.9 1-8.4 3.2-18.4 6.7-30.5 8.9-31.2 21.2-53 31.9-66.4 1.4-1.8 3.6-2.7 5.8-2.4 2.4.3 4.4 1.6 5.5 3.7l13.6 25.4c12.4 23.3 30.8 41.4 54.4 53.5l7.6 3.9c3.8 1.9 8.3 1.6 11.7-.8l11.5-8.3c4.6-3.3 6.3-9.3 4.1-14.6l-17-41.2c-2.4-5.9-8.4-9.7-14.7-9.3-10.3.7-21.1-.4-31.7-3.6-13-3.9-24.6-10.7-33.5-19.5-8.7-8.7-15.4-20.3-19.3-33.7-1.2-4.2-1-8.7.7-12.6 1.6-3.9 4.7-6.8 8.7-8.1 3.4-1.1 7.2-1.4 11.3-1.4 13.7 0 27.6 1.4 41.4 4.2 31.9 6.4 60.3 17.3 82.6 31.8 31.5 20.5 55.6 47 70.5 76.6 12.6 24.8 20.6 50.4 23.7 74.6 1.6 11.6 2.2 22.4 2.2 30.7 0 8.3-.6 14.7-1.9 19.6-.9 3.3-2.3 5.6-4.1 6.8-2.9 1.9-7.2 2.9-13.4 2.9-9.6 0-19.7-2.6-30.2-7.8-15.8-7.8-28.6-18.9-39.4-33.2-10.9-14.4-19.7-30.9-26.4-49.7-4.8-13.5-8.6-27.6-11.5-42.2-5.7-28.7-15.6-57.6-29.5-85.1-13.8-27.2-30.5-50.4-50.6-69.9z"/></svg>
+                            <span>hello@incredibleindiaguide.in</span>
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 384 512"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 86.04 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"/></svg>
+                            <span>Bhaktivedanta Swami Marg, Karol Bagh, New Delhi 110005</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="px-footer-bottom">
+                <span>&copy; <span id="pxYear">2026</span> Incredible India Guide. All rights reserved.</span>
+                <span>Discover India's 28 States, 8 UTs, authentic heritage, and cultural destinations in one place. &nbsp;|&nbsp; <a href="#top">Back to top</a></span>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- 1. District Registry & Data Sets -->
+    <script src="districts.js?v=3.0"></script>
+    <script src="districts-north.js?v=3.0"></script>
+    <script src="data-north.js?v=3.0"></script>
+    <script src="data-south.js?v=3.0"></script>
+    <script src="data-west.js?v=3.0"></script>
+    <script src="data-east.js?v=3.0"></script>
+    <script src="data-northeast.js?v=3.0"></script>
+
+    <!-- 2. Logic Engines & Custom Enhancements with Cache Busting -->
+    <script src="features.js?v=3.0"></script>
+    <script src="mobile-nav.js?v=3.0"></script>
+    <script src="whatsapp-dispatch.js?v=3.0"></script>
+    <script src="custom-drawer.js?v=3.0"></script>
+    <script src="tour-pages.js?v=3.0"></script>
+    <script src="cleaner.js?v=3.0"></script> 
+    <script src="category-pages.js?v=3.0"></script>
+    <script src="travel-services.js?v=3.0"></script>
+    <script src="popular-slider.js?v=3.0"></script>
+    <script src="food-guide.js?v=3.0"></script>
+    <script src="weather-widget.js?v=1.0"></script>
+    <script src="state-himachal.js?v=1.0"></script>
+    <script src="state-viewer.js?v=1.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="hero-cinematic.js?v=1.0"></script>
+    <script src="premium-home.js?v=1.0"></script>
+
+</body>
+                        </html>
