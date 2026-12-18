@@ -26,6 +26,10 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          # Pages is not enabled on this repository yet — enable it automatically
+          # (build type: GitHub Actions) instead of failing with "Get Pages site failed".
+          enablement: true
 
       - name: Prepare static site
         run: |
