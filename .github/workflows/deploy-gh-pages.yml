@@ -1,0 +1,44 @@
+name: Publish Static Site to gh-pages Branch
+
+# The repository is a plain static site (HTML/CSS/JS at the root).
+# This workflow publishes that exact content to the `gh-pages` branch so the
+# site is ready for GitHub Pages "Deploy from a branch" publishing.
+# The Pages *site* itself is created once from the repository Settings -> Pages,
+# after which this branch is deployed automatically on every push to main.
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Prepare static site
+        run: |
+          # Remove tooling folders so they are never published.
+          rm -rf .ideavo .github
+          touch .nojekyll
+          ls -la
+
+      - name: Publish to gh-pages branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan gh-pages
+          git add -A
+          git commit -m "Deploy static site to gh-pages"
+          git push --force origin gh-pages:gh-pages
